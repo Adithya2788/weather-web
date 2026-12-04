@@ -5,7 +5,9 @@
 }
 
 body {
-  background-image: url(https://ichef.bbci.co.uk/ace/standard/1920/cpsprodpb/24f2/live/491a48e0-1db9-11f0-a3df-cd11636dc668.jpghttps://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdjjLeNcuSqVwu6p_QheALvdeWDPJGlu1l_puueG5a7rqwdwOnALd8EbU&s=10);
+
+    background:
+        url("assets/nyc-background.png");
   background-repeat: no-repeat;
   background-size: contain;
   font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
